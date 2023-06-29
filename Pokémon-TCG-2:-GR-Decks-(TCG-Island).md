@@ -45,14 +45,14 @@
 
 # GR#4
 
-| _Water Pokémon_ | &nbsp; | &nbsp; | _Psychic Pokémon_ |  &nbsp; | &nbsp; | _Trainer Cards_ | &nbsp; | &nbsp; | _Energy Cards_ | &nbsp; |
+| _Water Pokémon_ | _13_ | &nbsp; | _Psychic Pokémon_ | _10_ | &nbsp; | _Trainer Cards_ | 10 | &nbsp; | _Energy Cards_ | 27 |
 | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: |
-|  | x | &nbsp; |  | x | &nbsp; |  | x | &nbsp; |  | x |
-|  | x | &nbsp; |  | x | &nbsp; |  | x | &nbsp; |  | x |
-|  | x | &nbsp; |  | x | &nbsp; |  | x | &nbsp; |  | x |
-|  | x | &nbsp; |  | x | &nbsp; |  | x | &nbsp; |  | x |
-|  | x | &nbsp; |  | x | &nbsp; |  | x | &nbsp; |  | x |
-|  | x | &nbsp; |  | x | &nbsp; |  | x | &nbsp; |  | x |
-|  | x | &nbsp; |  | x | &nbsp; |  | x | &nbsp; |  | x |
+| Psyduck Lv16 | x3 | &nbsp; | Drowzee Lv10 | x1 | &nbsp; | Energy Removal | x2  | &nbsp; | Water | x15 |
+| Dark Golduck Lv23 | x2 | &nbsp; | Drowzee Lv12 | x2 | &nbsp; | Full Heal | x2 | &nbsp; | Psychic | x12 |
+| Krabby Lv17 | x3 | &nbsp; | Dark Hypno Lv26 | x2 | &nbsp; | Bill | x2 | &nbsp; |  | x |
+| Kingler Lv33 | x2 | &nbsp; | Jynx Lv18 | x1 | &nbsp; | Professor Oak | x1 | &nbsp; |  | x |
+| Horsea Lv20 | x2 | &nbsp; | Jynx Lv27 | x2 | &nbsp; | Gust of Wind | x1 | &nbsp; |  | x |
+| Seadra Lv26 | x1 | &nbsp; | Mew Lv23 | x2 | &nbsp; | Imposter Prof. Oak | x1 | &nbsp; |  | x |
+| &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; | Lass | x1 |
 
 ***
