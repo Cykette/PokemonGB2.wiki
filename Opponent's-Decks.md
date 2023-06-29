@@ -1,6 +1,6 @@
 # Ronald I
 
-| <h3>_Water Pokémon_ | <h3># | <h3>Card Album | &nbsp; | <h3>Fighting Pokemon | <h3># | <h3>Card Album | &nbsp; | <h3>Colorless Pokemon | <h3># | <h3>Card Album |
+| _Water Pokémon_ | # | Card Album | &nbsp; | Fighting Pokemon | # | Card Album | &nbsp; | Colorless Pokemon | # | Card Album |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tentacool Lv10 | x3 | jomama | &nbsp; | yoy | 7 | yup | &nbsp; | yoy | 7 | yup |
 | Tentacruel Lv21 | x2 | jomama | &nbsp; | yoy | 7 | yup | &nbsp; | yoy | 7 | yup |
