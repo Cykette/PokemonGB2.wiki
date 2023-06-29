@@ -28,8 +28,8 @@
 | _Colorless Pokémon_ | &nbsp; | &nbsp; | _Misc. Pokémon_ |  &nbsp; | &nbsp; | _Trainer Cards_ | &nbsp; | &nbsp; | _Energy Cards_ | &nbsp; |
 | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: |
 | Kangaskhan Lv40 | x2 | &nbsp; | Flareon LV22 | x2 | &nbsp; | Bill | x4 | &nbsp; | Fighting | x16 |
-| Tauros Lv32 | x2 | &nbsp; | Vaporeon Lv29 | x2 | &nbsp; | Plus Power | x3 | &nbsp; | Double Colorless | x4 |
-| Ditto Lv19 | x2 | &nbsp; | Jolteon Lv24 | x2 | &nbsp; | Super Scoop Up | x2 | &nbsp; | Potion | x2 |
+| Tauros Lv32 | x2 | &nbsp; | Vaporeon Lv29 | x2 | &nbsp; | Plus Power | x3 | &nbsp; | Dbl. Colorless | x4 |
+| Ditto Lv19 | x2 | &nbsp; | Jolteon Lv24 | x2 | &nbsp; | S. Scoop Up | x2 | &nbsp; | Potion | x2 |
 | Eevee Lv09 | x4 | &nbsp; | Hitmonlee Lv23 | x | &nbsp; | Imposter Oak's Rev. | x2 | &nbsp; | Full Heal | x2 |
 | &nbsp; | &nbsp; | &nbsp; | Hitmonchan Lv33 | x | &nbsp; | Switch | x2 | &nbsp; | Recycle | x2 |
 | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; | Computer Error | x1 |
