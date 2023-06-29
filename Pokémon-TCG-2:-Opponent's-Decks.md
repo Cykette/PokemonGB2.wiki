@@ -1,4 +1,8 @@
-# ![217239](https://github.com/Cykette/PokemonGB2/assets/97459553/051d4230-7f06-4db6-92d7-64fe080c3d7d) Ronald Defeated I
+# Ronald (1st duel)
+
+**Retro Achievement:**
+
+![217239](https://github.com/Cykette/PokemonGB2/assets/97459553/051d4230-7f06-4db6-92d7-64fe080c3d7d) Ronald Defeated I
 
 | _Water Pokémon_ | &nbsp; | &nbsp; | _Fighting Pokémon_ | &nbsp; | &nbsp; | _Trainer Cards_ | &nbsp; | &nbsp; | _Energy Cards_ | &nbsp; |
 | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: |
@@ -13,7 +17,11 @@
 
 ***
 
-# ![217240](https://github.com/Cykette/PokemonGB2/assets/97459553/dc026a2b-48d0-4db9-aaa9-2c3935b39e4d) Ronald Defeated II
+# Ronald (2nd duel)
+
+**Retro Achievement:**
+
+![217240](https://github.com/Cykette/PokemonGB2/assets/97459553/dc026a2b-48d0-4db9-aaa9-2c3935b39e4d) Ronald Defeated II
 
 | _Grass Pokémon_ | &nbsp; | &nbsp; | _Colorless Pokémon_ |  &nbsp; | &nbsp; | _Trainer Cards_ | &nbsp; | &nbsp; | _Energy Cards_ | &nbsp; |
 | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: |
@@ -25,7 +33,11 @@
 
 ***
 
-# ![217241](https://github.com/Cykette/PokemonGB2/assets/97459553/d7ddfa73-59b7-404c-9499-17e2047d2ecb) Ronald Defeated III
+# Ronald (3rd duel)
+
+**Retro Achievement:**
+
+![217241](https://github.com/Cykette/PokemonGB2/assets/97459553/d7ddfa73-59b7-404c-9499-17e2047d2ecb) Ronald Defeated III
 
 | _Colorless Pokémon_ | &nbsp; | &nbsp; | _Misc. Pokémon_ |  &nbsp; | &nbsp; | _Trainer Cards_ | &nbsp; | &nbsp; | _Energy Cards_ | &nbsp; |
 | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: |
@@ -38,7 +50,11 @@
 
 ***
 
-# ![217242](https://github.com/Cykette/PokemonGB2/assets/97459553/fddb2cb4-3763-4881-872b-cc987c7df9ed) Ronald Defeated IV
+# Ronald (4th duel)
+
+**Retro Achievement:**
+
+![217242](https://github.com/Cykette/PokemonGB2/assets/97459553/fddb2cb4-3763-4881-872b-cc987c7df9ed) Ronald Defeated IV
 
 | _Psychic Pokémon_ | &nbsp; | &nbsp; | _Colorless Pokémon_ |  &nbsp; | &nbsp; | _Trainer Cards_ | &nbsp; | &nbsp; | _Energy Cards_ | &nbsp; |
 | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :--- | :---: |
