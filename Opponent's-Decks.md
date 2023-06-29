@@ -1,7 +1,3 @@
-# Jump to deck:
-
-***
-
 # ![217239](https://github.com/Cykette/PokemonGB2/assets/97459553/051d4230-7f06-4db6-92d7-64fe080c3d7d) Ronald Defeated I
 
 | _Water Pokémon_ | &nbsp; | &nbsp; | _Fighting Pokémon_ | &nbsp; | &nbsp; | _Colorless Pokémon_ | &nbsp; |
