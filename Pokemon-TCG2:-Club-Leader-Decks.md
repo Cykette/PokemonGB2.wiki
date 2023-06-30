@@ -1,4 +1,4 @@
-# Gene (Rock Club)
+# ![gene](https://github.com/Cykette/PokemonGB2/assets/97459553/e2cd156a-8cb0-4653-98b1-c4d7bd9de90f) Gene (Rock Club)
 
 |![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)| _Pokémon_ |![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)| &nbsp; |![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)| _Support_ |![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|
 | :--- |:---: | :---: | :--- | :--- | :---: | :---: |
