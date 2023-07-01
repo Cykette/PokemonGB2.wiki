@@ -60,3 +60,5 @@
 |![colorless30](https://github.com/Cykette/PokemonGB2/assets/97459553/4bd9469d-b4cb-4ec9-a0be-91f119a41152)|Dark Dragonair Lv28|x3|
 |![colorless30](https://github.com/Cykette/PokemonGB2/assets/97459553/4bd9469d-b4cb-4ec9-a0be-91f119a41152)|Dark Dragonite Lv33|x2|
 |![colorless30](https://github.com/Cykette/PokemonGB2/assets/97459553/4bd9469d-b4cb-4ec9-a0be-91f119a41152)|Kangaskhan Lv40|x2|
+
+***
