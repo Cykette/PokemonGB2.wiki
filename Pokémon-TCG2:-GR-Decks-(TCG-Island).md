@@ -1,6 +1,6 @@
 # GR#1
 
-|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|_Pokemon_|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|Trainer|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|Energy|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|
+|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![header](https://github.com/Cykette/PokemonGB2/assets/97459553/9efc59b4-3eae-4223-939f-1dbb11410c52)|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![header](https://github.com/Cykette/PokemonGB2/assets/97459553/9efc59b4-3eae-4223-939f-1dbb11410c52)|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![header](https://github.com/Cykette/PokemonGB2/assets/97459553/9efc59b4-3eae-4223-939f-1dbb11410c52)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)| Poliwag Lv15 | x4 |![lightning30](https://github.com/Cykette/PokemonGB2/assets/97459553/39b721a6-b1ac-487e-ab8f-59e3eba1ff10)| Voltorb Lv13| x4 |![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Bill | x2 | &nbsp; |
 |![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)| Poliwhirl Lv30 | x2 |![lightning30](https://github.com/Cykette/PokemonGB2/assets/97459553/39b721a6-b1ac-487e-ab8f-59e3eba1ff10)| Electrode Lv42 | x2 |![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)| Switch | x2 |
@@ -58,7 +58,4 @@
 
 ***
 
-![header](https://github.com/Cykette/PokemonGB2/assets/97459553/9a196e7f-61f6-40b8-91a1-050d760e02b8)
-
-
-
+![header](https://github.com/Cykette/PokemonGB2/assets/97459553/9efc59b4-3eae-4223-939f-1dbb11410c52)
