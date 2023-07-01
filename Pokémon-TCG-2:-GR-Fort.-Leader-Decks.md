@@ -1,1 +1,16 @@
-f
+# Parker (GR Grass Fort.)
+
+|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![header32](https://github.com/Cykette/PokemonGB2/assets/97459553/7c52a2ae-d572-4beb-8343-1b7410b39520)|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![trainer2](https://github.com/Cykette/PokemonGB2/assets/97459553/57eb375f-c2cb-4c35-9eb6-9e0015dfddee)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|![energyheader](https://github.com/Cykette/PokemonGB2/assets/97459553/89cf3ca0-2e95-4316-9d8f-263d86c20a98)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Oddish Lv21|x4|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Bill|x4|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Grass|x17|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Gloom Lv22|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Pokemon Trader|x3|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Double Colorless|x3|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Dark Gloom Lv21|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Pokemon Breeder|x2|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Rainbow|x3|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Vileplume Lv35|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Computer Search|x2|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Dark Vileplume Lv29|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Switch|x2|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Scyther Lv25|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Nightly Garbage Run|x2|
+|![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)|Squirtle Lv16|x3|
+|![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)|Wartortle Lv22|x2|
+|![colorless30](https://github.com/Cykette/PokemonGB2/assets/97459553/4bd9469d-b4cb-4ec9-a0be-91f119a41152)|Kangaskhan Lv40|x3|
+
+***
+
