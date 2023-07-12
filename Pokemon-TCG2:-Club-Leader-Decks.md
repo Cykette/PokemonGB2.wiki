@@ -77,3 +77,85 @@
 |![colorless30](https://github.com/Cykette/PokemonGB2/assets/97459553/4bd9469d-b4cb-4ec9-a0be-91f119a41152)|Chansey Lv55|x3|
 
 ***
+
+# ![mitch](https://github.com/Cykette/PokemonGB2/assets/97459553/3ae8cd03-99a5-44ab-8d12-6516e3e79e22) Mitch (Fighting Club)
+
+|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![header32](https://github.com/Cykette/PokemonGB2/assets/97459553/7c52a2ae-d572-4beb-8343-1b7410b39520)|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![trainer2](https://github.com/Cykette/PokemonGB2/assets/97459553/57eb375f-c2cb-4c35-9eb6-9e0015dfddee)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|![energyheader](https://github.com/Cykette/PokemonGB2/assets/97459553/89cf3ca0-2e95-4316-9d8f-263d86c20a98)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|![fighting30](https://github.com/Cykette/PokemonGB2/assets/97459553/b57e3f5f-8baf-45e4-8dda-0c112653a2e9)|Machop Lv18|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Energy Retrival|x2|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Fighting|x19|
+|![fighting30](https://github.com/Cykette/PokemonGB2/assets/97459553/b57e3f5f-8baf-45e4-8dda-0c112653a2e9)|Machop Lv24|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Gust of Wind|x2|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Psychic|x4|
+|![fighting30](https://github.com/Cykette/PokemonGB2/assets/97459553/b57e3f5f-8baf-45e4-8dda-0c112653a2e9)|Machoke Lv24|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Plus Power|x2|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Double Colorless|x3|
+|![fighting30](https://github.com/Cykette/PokemonGB2/assets/97459553/b57e3f5f-8baf-45e4-8dda-0c112653a2e9)|Machoke Lv40|x1|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Bill|x2|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Rainbow|x2|
+|![fighting30](https://github.com/Cykette/PokemonGB2/assets/97459553/b57e3f5f-8baf-45e4-8dda-0c112653a2e9)|Machamp Lv54|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Scoop Up|x2|
+|![fighting30](https://github.com/Cykette/PokemonGB2/assets/97459553/b57e3f5f-8baf-45e4-8dda-0c112653a2e9)|Hitmonlee Lv23|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Full Heal|x1|
+|![fighting30](https://github.com/Cykette/PokemonGB2/assets/97459553/b57e3f5f-8baf-45e4-8dda-0c112653a2e9)|Hitmonchan Lv33|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Professor Oak|x1|
+|![psychic30](https://github.com/Cykette/PokemonGB2/assets/97459553/c8c03d17-2e59-4d52-b4ef-72fc747281b6)|Mr. Mime Lv20|x3|
+|![colorless30](https://github.com/Cykette/PokemonGB2/assets/97459553/4bd9469d-b4cb-4ec9-a0be-91f119a41152)|Lickitung Lv20|x2|
+|![colorless30](https://github.com/Cykette/PokemonGB2/assets/97459553/4bd9469d-b4cb-4ec9-a0be-91f119a41152)|Kangaskhan Lv38|x2|
+
+***
+
+# ![nikki](https://github.com/Cykette/PokemonGB2/assets/97459553/ba8e53fd-aefc-4d09-b3a4-abaac64ceef5) Nikki (Grass Club)
+
+|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![header32](https://github.com/Cykette/PokemonGB2/assets/97459553/7c52a2ae-d572-4beb-8343-1b7410b39520)|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![trainer2](https://github.com/Cykette/PokemonGB2/assets/97459553/57eb375f-c2cb-4c35-9eb6-9e0015dfddee)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|![energyheader](https://github.com/Cykette/PokemonGB2/assets/97459553/89cf3ca0-2e95-4316-9d8f-263d86c20a98)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Bulbasaur Lv12|x4|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Bill|x4|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Grass|x20|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Ivysaur Lv26|x3|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Energy Retrieval|x3|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Double Colorless|x2|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Venusaur Lv67|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Pokemon Center|x2|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Caterpie Lv13|x4|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Pokemon Breeder|x2|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Metapod Lv20|x3|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Poke Ball|x2|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Butterfree Lv28|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Professor Oak|x1|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Exeggcute Lv14|x4|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Exeggutor Lv35|x3|
+
+***
+
+# ![rick](https://github.com/Cykette/PokemonGB2/assets/97459553/54626268-4035-492d-8c80-f215dc3fb142) Rick (Science Club)
+
+|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![header32](https://github.com/Cykette/PokemonGB2/assets/97459553/7c52a2ae-d572-4beb-8343-1b7410b39520)|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![trainer2](https://github.com/Cykette/PokemonGB2/assets/97459553/57eb375f-c2cb-4c35-9eb6-9e0015dfddee)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|![energyheader](https://github.com/Cykette/PokemonGB2/assets/97459553/89cf3ca0-2e95-4316-9d8f-263d86c20a98)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Ekans Lv15|x3|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Energy Retrieval|x2|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Grass|x25|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Arbok Lv30|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Defender|x2|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Zubat Lv12|x3|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Bill|x2|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Grimer Lv10|x4|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Master Ball|x2|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Koffing Lv13|x4|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Super Potion|x1|
+|![grass30](https://github.com/Cykette/PokemonGB2/assets/97459553/20223530-086e-4b76-9bde-22193578b767)|Weezing Lv26|x3|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Professor Oak|x1|
+|![colorless30](https://github.com/Cykette/PokemonGB2/assets/97459553/4bd9469d-b4cb-4ec9-a0be-91f119a41152)|Chansey Lv55|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Gambler|x1|
+||||![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Bill's Teleporter|x1|
+||||![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Lass|x1|
+||||![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|The Rocket's Trap|x1|
+
+***
+
+# ![amy](https://github.com/Cykette/PokemonGB2/assets/97459553/24ba5fa0-f0e8-4c71-a8bb-de18f9e9c989) Amy (Water Club)
+
+|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![header32](https://github.com/Cykette/PokemonGB2/assets/97459553/7c52a2ae-d572-4beb-8343-1b7410b39520)|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![trainer2](https://github.com/Cykette/PokemonGB2/assets/97459553/57eb375f-c2cb-4c35-9eb6-9e0015dfddee)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|![energyheader](https://github.com/Cykette/PokemonGB2/assets/97459553/89cf3ca0-2e95-4316-9d8f-263d86c20a98)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)|Squirtle Lv15|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Bill|x4|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Water|x25|
+|![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)|Squirtle Lv16|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Energy Retrieval| x2|
+|![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)|Wartortle Lv22|x3|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Professor Oak|x2|
+|![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)|Blastoise Lv52|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Potion|x2|
+|![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)|Seel Lv10|x4|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Computer Search|x2|
+|![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)|Dewgong Lv24|x3|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Switch|x2|
+|![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)|Lapras Lv31|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Pokemon Trader|x2|
+||||![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Pokemon Breeder|x1|
+
+***
+
+# ![ken](https://github.com/Cykette/PokemonGB2/assets/97459553/ed246321-b49e-437a-b9fa-21611fd56a96) Ken (Fire Club)
+
+|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![header32](https://github.com/Cykette/PokemonGB2/assets/97459553/7c52a2ae-d572-4beb-8343-1b7410b39520)|![ball35](https://github.com/Cykette/PokemonGB2/assets/97459553/3302b6f6-b9f6-4ff0-9f53-178bfcd7ae0a)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![trainer2](https://github.com/Cykette/PokemonGB2/assets/97459553/57eb375f-c2cb-4c35-9eb6-9e0015dfddee)|![sball35](https://github.com/Cykette/PokemonGB2/assets/97459553/ccbf1c04-e384-4c9c-a5ca-edae90223af2)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|![energyheader](https://github.com/Cykette/PokemonGB2/assets/97459553/89cf3ca0-2e95-4316-9d8f-263d86c20a98)|![eball35](https://github.com/Cykette/PokemonGB2/assets/97459553/008c81dd-e7da-4fc5-8ba2-36d7cc3ab28b)|
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|![Fire30](https://github.com/Cykette/PokemonGB2/assets/97459553/34369815-0813-47f0-af3a-2e03b0bfa979)|Growlithe Lv12|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Bill|x4|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Fire|x12|
+|![Fire30](https://github.com/Cykette/PokemonGB2/assets/97459553/34369815-0813-47f0-af3a-2e03b0bfa979)|Growlithe Lv18|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Energy Retrieval|x2|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Water|x6|
+|![Fire30](https://github.com/Cykette/PokemonGB2/assets/97459553/34369815-0813-47f0-af3a-2e03b0bfa979)|Arcanine Lv45|x3|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Professor Oak|x2|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Fighting|x5|
+|![Fire30](https://github.com/Cykette/PokemonGB2/assets/97459553/34369815-0813-47f0-af3a-2e03b0bfa979)|Magmar Lv31|x3|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Plus Power|x2|![energy30](https://github.com/Cykette/PokemonGB2/assets/97459553/9c919293-3672-402f-8f5d-668210d3079f)|Double Colorless|x2|
+|![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)|Seel Lv12|x2|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Switch|x2|
+|![Water30](https://github.com/Cykette/PokemonGB2/assets/97459553/6634db28-0941-400d-92d5-e263a8c97565)|Dewgong Lv42|x1|![Trainer30](https://github.com/Cykette/PokemonGB2/assets/97459553/d30eec2d-3852-44db-acd0-a70efa4f4f87)|Pokemon Trader|x2|
+|![fighting30](https://github.com/Cykette/PokemonGB2/assets/97459553/b57e3f5f-8baf-45e4-8dda-0c112653a2e9)|Hitmonchan Lv23|x2|
+|![fighting30](https://github.com/Cykette/PokemonGB2/assets/97459553/b57e3f5f-8baf-45e4-8dda-0c112653a2e9)|Hitmonchan Lv33|x1|
+|![colorless30](https://github.com/Cykette/PokemonGB2/assets/97459553/4bd9469d-b4cb-4ec9-a0be-91f119a41152)|Doduo Lv10|x3|
+|![colorless30](https://github.com/Cykette/PokemonGB2/assets/97459553/4bd9469d-b4cb-4ec9-a0be-91f119a41152)|Dodrio Lv28|x1|
+
+***
+
