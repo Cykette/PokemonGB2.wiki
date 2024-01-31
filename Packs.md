@@ -7,9 +7,7 @@
 * Packs: 1 of each
 * Note: He's the only non-GR trainer that gives both packs.
 
-***
-
-# Premier
+![Premier25](https://github.com/Cykette/PokemonGB2/assets/97459553/774f581d-c979-496a-9ee4-14053c540fa9)
 
 * Trainer: David
 * Location: Science Club
