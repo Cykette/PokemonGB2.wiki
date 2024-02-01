@@ -16,7 +16,7 @@
 
 ***
 
-# Legends
+![Legends25](https://github.com/Cykette/PokemonGB2/assets/97459553/98d521f9-8c9a-4507-8b4e-ddc38fe1289e)
 
 * Trainer: Sara, Joseph
 * Location: Water Club, Science Club
@@ -24,7 +24,7 @@
 
 ***
 
-# Lost Isle
+![Lost Isle25](https://github.com/Cykette/PokemonGB2/assets/97459553/15aa6534-58fa-4ba9-88df-ffd189ac7f25)
 
 * Trainer: Michael
 * Location: Fighting Club
@@ -33,7 +33,7 @@
 
 ***
 
-# Assault
+![Assault25](https://github.com/Cykette/PokemonGB2/assets/97459553/34ee37c1-aa4e-4bf0-bc9f-c197ed3601d3)
 
 * Trainer: John
 * Location: Fire Club
@@ -42,7 +42,7 @@
 
 ***
 
-# Flight
+![Flight25](https://github.com/Cykette/PokemonGB2/assets/97459553/c1a9b18d-1aae-4ca9-a2a2-7e7e33ebed99)
 
 * Trainer: Joshua, Nicholas
 * Location: Water Club, Lightning Club
